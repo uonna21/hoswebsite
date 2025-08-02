@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+  <meta charset="UTF-8">
+  <title>الاستقبال</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2>إضافة مريض جديد</h2>
+    <input type="text" id="patientName" placeholder="اسم المريض">
+    <select id="doctorSelect">
+      <option value="د. أحمد">د. أحمد</option>
+      <option value="د. سارة">د. سارة</option>
+    </select>
+    <button onclick="assignPatient()">تسجيل المريض</button>
+
+    <h3>قائمة المرضى:</h3>
+    <ul id="patientList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
